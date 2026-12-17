@@ -135,6 +135,12 @@ const routes: RouteRecordRaw[] = [
                 path: 'wallet',
                 component: () => import('@/screens/wallet/Overview.vue')
             },
+
+            // Messages (DM v5 — testnet)
+            {
+                path: 'messages',
+                component: () => import('@/screens/Messages.vue')
+            },
             {
                 path: 'wallet/deposit',
                 component: () => import('@/screens/wallet/Deposit.vue')

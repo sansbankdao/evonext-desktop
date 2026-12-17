@@ -57,6 +57,7 @@ import {
     ArrowLeftStartOnRectangleIcon,
     ArrowRightStartOnRectangleIcon,
     // BookmarkSquareIcon,
+    ChatBubbleLeftRightIcon,
     HashtagIcon,
     HomeIcon,
     // MagnifyingGlassIcon,
@@ -102,6 +103,11 @@ const navLinks = ref([
         to: '/wallet',
         text: 'Wallet',
         icon: WalletIcon,
+    },
+    {
+        to: '/messages',
+        text: 'Messages',
+        icon: ChatBubbleLeftRightIcon,
     },
     // {
     //     to: '/favorites',
